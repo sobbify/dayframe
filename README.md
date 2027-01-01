@@ -71,3 +71,8 @@ Gemini can use Google Search, and can edit or delete tasks and memories after yo
     echo "<GRANDSTREAM_IP>" > ~/.dayframe/phone_ip     # Debian: the Grandstream's IP
     sh /root/dayframe/run.sh                    # Debian: runs server + bridge
     sh install-boot.sh                          # TERMUX side, needs Termux:Boot
+
+## License
+Copyright (C) 2027 Harshit Bery
+
+This program is free software under the GNU General Public License, version 3 only. See LICENSE. It comes without any warranty.
